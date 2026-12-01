@@ -302,3 +302,7 @@ Date: 20th July 2026
 - First Wireshark lab: triaged a short office capture as a Kilele Pay ticket.
 - Identified a host doing network reconnaissance and three services sending credentials in plain text.
 - Lesson: a scan and a flood look nothing alike once you know what each is trying to do.
+
+## 1 Dec: 
+- Finished Messer 3.3, data protection: data types and classifications, states of data, encryption, hashing, masking, tokenization and segmentation in practice.
+- Cold quiz on 3.3 [17/18]. Only 3.4 left in Domain 3.

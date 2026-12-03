@@ -311,3 +311,7 @@ Date: 20th July 2026
 - Messer 3.4 mostly done, with two videos left
 - Domain 2 spaced recheck: 9/10 a week later, cold so the fix held
 - Started a daily Linux practice: a simulated IT intern role with small tasks in my own terminal, inside a practice environment I set up.
+
+## 3 Dec:
+- Messer 3.4 finished and quizzed, so Domain 3 is complete.
+- Linuc practice day 2

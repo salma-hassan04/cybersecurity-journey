@@ -314,4 +314,8 @@ Date: 20th July 2026
 
 ## 3 Dec:
 - Messer 3.4 finished and quizzed, so Domain 3 is complete.
-- Linuc practice day 2
+- LinuX practice day 2
+
+## 7 Dec:
+-  Domain 4 started. Messer 4.1 done (secure baselines, hardening targets, wireless security, application security).
+-  Linux practice day 3.

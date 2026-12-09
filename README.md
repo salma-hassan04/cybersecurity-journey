@@ -319,3 +319,11 @@ Date: 20th July 2026
 ## 7 Dec:
 -  Domain 4 started. Messer 4.1 done (secure baselines, hardening targets, wireless security, application security).
 -  Linux practice day 3.
+
+## 8 Dec: 
+- Messer 4.2 done (asset management). 4.1 quizzed cold. 
+- Workstation baseline lab started: mapped my IP, default route and connectivity with ip a, ip route and ping.
+
+## 9 Dec: 
+- Lab 02, workstation network baseline: finished with nslookup and ss, documented my IP, gateway, DNS server and listening services, and confirmed nothing is exposed to the network.
+- Messer 4.2 quizzed. Started 4.3.

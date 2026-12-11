@@ -327,3 +327,11 @@ Date: 20th July 2026
 ## 9 Dec: 
 - Lab 02, workstation network baseline: finished with nslookup and ss, documented my IP, gateway, DNS server and listening services, and confirmed nothing is exposed to the network.
 - Messer 4.2 quizzed. Started 4.3.
+
+## 10 Dec: 
+- Messer 4.3 finished (vulnerability management) and quizzed cold.
+- Domain 3 spaced recall [18/20].
+- Google Course 3, Module 1 done.
+
+## 11 Dec: 
+- Lab 03, Wireshark basics: captured my own browsing and learned to find DNS and HTTP traffic with five core display filters.
